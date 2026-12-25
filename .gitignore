@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+bifurcation_x_&_y_data*.txt
+basin_of_attraction_orbit_*.txt
