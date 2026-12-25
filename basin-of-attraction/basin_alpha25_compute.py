@@ -128,7 +128,7 @@ for i in tqdm(range(num_segments_x), desc="Processing x segments"):
             
 # Save the data into a txt file
 
-        coordinate = list(zip([i],[j],[xi],[yi],[basin[i][j]],['red' if basin[i][j] == 1.0 else 'blue']))
+        coordinate = list(zip([i],[j],[float(xi)],[float(yi)],[float(basin[i][j])],['red' if basin[i][j] == 1.0 else 'blue']))
         for element in coordinate:
             file1 = open("basin_of_attraction_data.txt","a")
             file1.write(f"{element} \n")

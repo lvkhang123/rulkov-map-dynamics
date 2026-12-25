@@ -154,7 +154,7 @@ for i in range(num_segments_x):
             
 # Save the data into a txt file
 
-        coordinate = list(zip([i],[j],[xi],[yi],[basin[i][j]],['white' if basin[i][j] == 1.0 else ('red' if basin[i][j] == 2.0 else 'blue')]))
+        coordinate = list(zip([i],[j],[float(xi)],[float(yi)],[float(basin[i][j])],['white' if basin[i][j] == 1.0 else ('red' if basin[i][j] == 2.0 else 'blue')]))
         if basin[i][j] == 0:
             print(xi,yi,n,x,y)
         for element in coordinate:
